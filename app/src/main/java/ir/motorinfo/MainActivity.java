@@ -82,7 +82,7 @@ public class MainActivity extends Activity {
         hero.setPadding(dp(20),dp(20),dp(20),dp(20));
         hero.setBackground(gradient(accent,theme==1?Color.rgb(30,165,137):(theme==2?Color.rgb(32,83,153):Color.rgb(173,67,35))));
         LinearLayout.LayoutParams hp=params(-1,-2); hp.topMargin=dp(20); root.addView(hero,hp);
-        hero.addView(label("دنیای موتور،\\nبا انتخاب تو!",25,Color.WHITE,true));
+        hero.addView(label("دنیای موتور، با انتخاب تو!",25,Color.WHITE,true));
         TextView sub=label("هر موضوع را باز کن و کامل‌تر یاد بگیر",13,Color.WHITE,false);
         sub.setPadding(0,dp(8),0,0); hero.addView(sub);
 
